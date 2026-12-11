@@ -1,0 +1,241 @@
+Record_ID,Year,Month,Region,Crop_Type,Variety,Season,Area_Harvested_Ha,Rainfall_mm,Avg_Temp_C,Fertilizer_Used_Kg,Yield_MT,Current_Stock_MT,Farmgate_Price_PHP,Total_Value_PHP,Yield_Status
+REC-0001,2026,5,Nueva Ecija,Palay (Rice),NSIC Rc 222,Dry Season,5.17,68.7,28.3,1557.5,24.52,20.33,18.62,456562.4,Optimal
+REC-0002,2025,5,Iloilo,Corn (White),Tiniguib,Dry Season,16.01,123.4,28.0,2933.5,55.91,24.04,18.86,1054462.6,Low Yield
+REC-0003,2024,12,Cotabato,Palay (Rice),Mestiso 20,Dry Season,13.58,121.1,28.3,3599.5,60.58,38.1,19.09,1156472.2,Optimal
+REC-0004,2026,8,Isabela,Palay (Rice),NSIC Rc 402,Wet Season,2.31,398.2,26.5,630.1,11.49,5.91,20.37,234051.3,High Yield
+REC-0005,2023,10,Bukidnon,Corn (Yellow),Pioneer P3582,Wet Season,12.07,274.8,29.2,3401.5,63.73,52.44,17.34,1105078.2,High Yield
+REC-0006,2026,8,Iloilo,Corn (White),IPB Var 6,Wet Season,9.88,247.4,27.7,1973.3,34.3,6.93,20.11,689773.0,Low Yield
+REC-0007,2024,3,Isabela,Corn (White),IPB Var 6,Dry Season,18.11,137.5,32.6,3447.5,63.13,37.01,20.38,1286589.4,Low Yield
+REC-0008,2026,3,Cotabato,Palay (Rice),Mestiso 20,Dry Season,15.4,83.0,31.4,3597.6,66.69,49.63,24.33,1622567.7,Optimal
+REC-0009,2024,9,Cotabato,Corn (Yellow),Dekalb 6919S,Wet Season,18.2,206.6,27.3,3790.0,88.85,56.59,17.53,1557540.5,High Yield
+REC-0010,2024,4,Bukidnon,Palay (Rice),NSIC Rc 402,Dry Season,23.66,121.9,32.2,7175.3,110.23,39.35,22.25,2452617.5,Optimal
+REC-0011,2025,12,Isabela,Palay (Rice),Mestiso 20,Dry Season,11.29,156.0,29.9,2225.2,47.41,28.61,20.13,954363.3,Optimal
+REC-0012,2024,7,Negros Occidental,Palay (Rice),NSIC Rc 222,Wet Season,5.37,308.2,27.4,1487.2,25.97,8.33,20.12,522516.4,High Yield
+REC-0013,2025,1,Negros Occidental,Palay (Rice),Mestiso 20,Dry Season,3.02,80.5,29.5,838.0,13.42,4.52,24.49,328655.8,Optimal
+REC-0014,2022,1,Bukidnon,Corn (White),Tiniguib,Dry Season,7.13,67.4,30.9,2267.3,28.52,17.7,17.59,501666.8,Optimal
+REC-0015,2026,4,Negros Occidental,Corn (Yellow),Dekalb 6919S,Dry Season,24.61,97.9,32.9,7180.4,130.66,98.11,18.13,2368865.8,High Yield
+REC-0016,2023,3,Nueva Ecija,Palay (Rice),Mestiso 20,Dry Season,20.52,91.8,28.6,6395.5,95.66,49.02,20.89,1998337.4,Optimal
+REC-0017,2022,9,Isabela,Corn (White),USM Var 10,Wet Season,6.41,309.9,28.3,1358.9,22.36,18.46,20.98,469112.8,Low Yield
+REC-0018,2022,3,Negros Occidental,Corn (Yellow),Dekalb 6919S,Dry Season,17.96,151.6,33.1,4249.9,90.34,67.36,18.99,1715556.6,High Yield
+REC-0019,2024,9,Isabela,Corn (White),Tiniguib,Wet Season,17.09,181.2,26.1,4389.1,64.44,41.79,17.51,1128344.4,Optimal
+REC-0020,2024,1,Isabela,Palay (Rice),NSIC Rc 222,Dry Season,8.74,115.1,31.1,2351.8,39.74,22.37,20.0,794800.0,Optimal
+REC-0021,2024,11,Cotabato,Corn (White),USM Var 10,Wet Season,20.18,300.6,27.8,5023.9,75.29,12.58,17.76,1337150.4,Optimal
+REC-0022,2025,5,Isabela,Corn (Yellow),NK6410 BT/GT,Dry Season,22.26,139.7,33.7,5037.6,110.45,60.81,17.49,1931770.5,High Yield
+REC-0023,2026,7,Bukidnon,Corn (White),USM Var 10,Wet Season,7.81,296.5,27.0,1837.4,28.25,10.08,17.64,498330.0,Optimal
+REC-0024,2022,11,Negros Occidental,Palay (Rice),Mestiso 20,Wet Season,18.16,312.7,26.7,4336.1,85.33,49.33,20.04,1710013.2,Optimal
+REC-0025,2025,4,Negros Occidental,Palay (Rice),NSIC Rc 402,Dry Season,16.77,134.2,32.8,5108.2,77.59,43.05,19.06,1478865.4,Optimal
+REC-0026,2026,6,Iloilo,Palay (Rice),NSIC Rc 222,Wet Season,15.38,187.3,25.6,4539.6,75.43,18.02,20.66,1558383.8,High Yield
+REC-0027,2025,12,Isabela,Corn (Yellow),NK6410 BT/GT,Dry Season,16.14,60.2,28.3,4105.8,83.36,69.45,18.27,1522987.2,High Yield
+REC-0028,2022,8,Nueva Ecija,Corn (Yellow),Pioneer P3582,Wet Season,7.86,285.4,25.8,1442.7,37.61,27.65,19.33,727001.3,Optimal
+REC-0029,2023,10,Negros Occidental,Corn (Yellow),NK6410 BT/GT,Wet Season,5.18,240.1,27.7,1450.6,26.75,17.83,19.3,516275.0,High Yield
+REC-0030,2024,12,Bukidnon,Corn (Yellow),Pioneer P3582,Dry Season,14.8,69.0,28.7,3372.4,74.07,15.99,15.41,1141418.7,High Yield
+REC-0031,2026,12,Isabela,Palay (Rice),NSIC Rc 160,Dry Season,1.9,141.6,32.8,434.1,8.94,7.28,18.79,167982.6,Optimal
+REC-0032,2023,3,Iloilo,Corn (White),USM Var 10,Dry Season,13.32,152.8,32.0,2701.4,47.09,28.24,16.82,792053.8,Low Yield
+REC-0033,2025,8,Nueva Ecija,Palay (Rice),Mestiso 20,Wet Season,17.41,317.6,26.0,5111.0,86.0,52.12,23.42,2014120.0,High Yield
+REC-0034,2025,2,Bukidnon,Palay (Rice),NSIC Rc 222,Dry Season,2.42,124.2,30.0,657.8,11.3,7.09,20.81,235153.0,Optimal
+REC-0035,2025,10,Negros Occidental,Palay (Rice),NSIC Rc 402,Wet Season,17.87,330.9,29.0,5055.6,86.99,58.76,19.56,1701524.4,High Yield
+REC-0036,2025,2,Nueva Ecija,Corn (White),IPB Var 6,Dry Season,7.38,119.7,33.2,1908.9,28.03,17.54,17.57,492487.1,Optimal
+REC-0037,2022,1,Negros Occidental,Corn (Yellow),Dekalb 6919S,Dry Season,13.37,149.2,29.9,4082.8,72.02,39.71,19.28,1388545.6,High Yield
+REC-0038,2024,12,Bukidnon,Corn (Yellow),NK6410 BT/GT,Dry Season,9.22,130.7,32.5,2681.4,48.86,10.45,18.55,906353.0,High Yield
+REC-0039,2023,5,Cotabato,Palay (Rice),NSIC Rc 402,Dry Season,18.82,115.5,32.2,5939.8,88.75,65.4,23.7,2103375.0,Optimal
+REC-0040,2022,2,Iloilo,Palay (Rice),Mestiso 20,Dry Season,22.46,67.6,31.1,4776.2,95.52,72.04,21.99,2100484.8,Optimal
+REC-0041,2026,4,Negros Occidental,Corn (White),IPB Var 6,Dry Season,9.73,135.0,30.9,2266.3,35.26,16.01,17.99,634327.4,Optimal
+REC-0042,2023,4,Isabela,Palay (Rice),NSIC Rc 160,Dry Season,4.29,64.1,31.9,1220.3,19.86,16.36,22.0,436920.0,Optimal
+REC-0043,2022,6,Negros Occidental,Palay (Rice),NSIC Rc 222,Wet Season,11.75,372.5,29.4,3029.6,55.86,44.32,24.05,1343433.0,Optimal
+REC-0044,2022,2,Isabela,Palay (Rice),NSIC Rc 402,Dry Season,5.41,76.0,29.8,1728.0,25.48,10.67,22.68,577886.4,Optimal
+REC-0045,2023,8,Isabela,Corn (Yellow),Dekalb 6919S,Wet Season,10.77,205.6,26.8,2194.4,51.92,17.45,16.03,832277.6,High Yield
+REC-0046,2022,9,Nueva Ecija,Palay (Rice),Mestiso 20,Wet Season,8.77,375.3,28.2,1778.3,40.04,29.06,23.97,959758.8,Optimal
+REC-0047,2023,10,Negros Occidental,Corn (White),IPB Var 6,Wet Season,23.42,387.9,25.7,4302.1,81.85,20.9,20.94,1713939.0,Low Yield
+REC-0048,2024,11,Negros Occidental,Corn (Yellow),Dekalb 6919S,Wet Season,14.87,195.2,25.6,2955.3,71.73,14.54,15.06,1080253.8,High Yield
+REC-0049,2024,5,Bukidnon,Corn (Yellow),NK6410 BT/GT,Dry Season,15.25,137.1,32.5,3551.7,76.13,26.06,16.13,1227976.9,High Yield
+REC-0050,2023,12,Negros Occidental,Palay (Rice),NSIC Rc 222,Dry Season,7.81,52.7,31.0,1926.5,34.1,12.46,23.49,801009.0,Optimal
+REC-0051,2024,9,Cotabato,Corn (White),IPB Var 6,Wet Season,15.36,295.2,27.2,4452.2,59.88,34.86,20.56,1231132.8,Optimal
+REC-0052,2023,11,Iloilo,Corn (White),Tiniguib,Wet Season,3.64,354.3,27.7,885.0,13.65,4.89,20.6,281190.0,Optimal
+REC-0053,2026,4,Bukidnon,Corn (Yellow),NK6410 BT/GT,Dry Season,12.29,151.1,32.6,2326.2,58.87,17.45,16.56,974887.2,Optimal
+REC-0054,2022,7,Nueva Ecija,Corn (Yellow),Dekalb 6919S,Wet Season,4.51,216.5,26.1,1216.4,23.27,9.12,15.82,368131.4,High Yield
+REC-0055,2026,2,Nueva Ecija,Corn (White),USM Var 10,Dry Season,15.65,76.9,32.9,3573.1,56.93,29.84,18.97,1079962.1,Optimal
+REC-0056,2022,10,Iloilo,Palay (Rice),NSIC Rc 160,Wet Season,17.72,189.4,28.7,4747.3,85.2,64.88,18.99,1617948.0,High Yield
+REC-0057,2023,4,Negros Occidental,Corn (White),IPB Var 6,Dry Season,20.45,139.8,29.1,4280.4,72.96,29.79,19.28,1406668.8,Low Yield
+REC-0058,2024,8,Iloilo,Palay (Rice),NSIC Rc 222,Wet Season,4.63,344.9,28.9,1319.3,21.84,16.53,18.68,407971.2,Optimal
+REC-0059,2026,12,Negros Occidental,Palay (Rice),NSIC Rc 402,Dry Season,1.97,88.6,29.3,444.9,9.07,4.53,23.24,210786.8,Optimal
+REC-0060,2023,8,Cotabato,Palay (Rice),NSIC Rc 402,Wet Season,15.28,315.5,27.0,3472.3,70.86,40.76,23.9,1693554.0,Optimal
+REC-0061,2026,9,Bukidnon,Palay (Rice),NSIC Rc 402,Wet Season,7.07,204.4,26.1,1516.0,32.08,8.71,20.21,648336.8,Optimal
+REC-0062,2024,8,Nueva Ecija,Corn (White),USM Var 10,Wet Season,17.88,419.3,29.1,4660.2,67.15,10.32,20.63,1385304.5,Optimal
+REC-0063,2024,9,Cotabato,Corn (White),Tiniguib,Wet Season,18.38,308.4,27.4,5466.2,71.37,37.18,19.81,1413839.7,Optimal
+REC-0064,2026,11,Cotabato,Corn (Yellow),Pioneer P3582,Wet Season,23.4,257.0,27.9,5421.6,117.29,62.64,17.04,1998621.6,High Yield
+REC-0065,2023,4,Bukidnon,Corn (Yellow),Pioneer P3582,Dry Season,7.48,131.8,32.6,1970.2,37.76,30.23,16.57,625683.2,High Yield
+REC-0066,2026,8,Cotabato,Corn (White),Tiniguib,Wet Season,24.79,229.2,27.0,7677.5,97.55,17.92,19.75,1926612.5,Optimal
+REC-0067,2026,12,Negros Occidental,Corn (Yellow),Dekalb 6919S,Dry Season,5.35,69.7,32.9,1461.2,27.12,11.52,18.95,513924.0,High Yield
+REC-0068,2024,6,Cotabato,Corn (White),USM Var 10,Wet Season,14.18,285.3,27.8,3257.9,51.86,27.09,18.26,946963.6,Optimal
+REC-0069,2024,6,Nueva Ecija,Palay (Rice),Mestiso 20,Wet Season,23.59,330.6,26.8,4706.2,106.01,82.23,21.7,2300417.0,Optimal
+REC-0070,2022,5,Negros Occidental,Corn (Yellow),Pioneer P3582,Dry Season,19.8,67.2,29.2,5543.4,104.36,70.78,17.22,1797079.2,High Yield
+REC-0071,2026,8,Isabela,Palay (Rice),NSIC Rc 222,Wet Season,15.69,300.5,27.7,3892.5,74.49,42.38,18.57,1383279.3,Optimal
+REC-0072,2024,5,Nueva Ecija,Corn (Yellow),Pioneer P3582,Dry Season,20.93,165.1,30.1,4433.6,102.42,36.01,16.91,1731922.2,High Yield
+REC-0073,2023,9,Bukidnon,Corn (Yellow),Pioneer P3582,Wet Season,7.52,354.3,27.9,1461.2,35.98,7.34,15.31,550853.8,Optimal
+REC-0074,2024,7,Cotabato,Palay (Rice),NSIC Rc 222,Wet Season,4.39,236.6,26.2,904.7,20.29,7.76,23.52,477220.8,Optimal
+REC-0075,2022,5,Bukidnon,Palay (Rice),NSIC Rc 402,Dry Season,9.38,146.3,28.0,2126.4,40.7,15.97,24.02,977614.0,Optimal
+REC-0076,2022,11,Nueva Ecija,Palay (Rice),NSIC Rc 160,Wet Season,2.27,399.1,26.5,592.2,10.03,1.74,19.49,195484.7,Optimal
+REC-0077,2023,12,Nueva Ecija,Palay (Rice),NSIC Rc 222,Dry Season,6.5,111.8,33.9,1587.7,28.89,8.06,21.71,627201.9,Optimal
+REC-0078,2024,11,Bukidnon,Palay (Rice),Mestiso 20,Wet Season,20.29,263.9,27.4,5427.5,97.61,71.8,20.77,2027359.7,High Yield
+REC-0079,2024,2,Cotabato,Corn (Yellow),NK6410 BT/GT,Dry Season,13.82,102.9,30.4,3570.4,70.89,57.58,18.88,1338403.2,High Yield
+REC-0080,2023,12,Nueva Ecija,Palay (Rice),NSIC Rc 160,Dry Season,20.32,167.5,33.0,6124.0,94.09,50.45,20.95,1971185.5,Optimal
+REC-0081,2026,8,Nueva Ecija,Palay (Rice),NSIC Rc 402,Wet Season,3.95,372.0,26.2,1072.0,18.94,12.42,19.96,378042.4,Optimal
+REC-0082,2025,5,Isabela,Corn (White),USM Var 10,Dry Season,4.82,98.8,29.9,926.3,16.83,11.19,19.35,325660.5,Low Yield
+REC-0083,2025,12,Nueva Ecija,Corn (White),IPB Var 6,Dry Season,18.04,159.3,31.7,4095.5,65.48,47.9,16.65,1090242.0,Optimal
+REC-0084,2022,2,Cotabato,Palay (Rice),Mestiso 20,Dry Season,21.74,76.3,33.8,6286.5,100.01,54.61,19.19,1919191.9,Optimal
+REC-0085,2023,3,Negros Occidental,Corn (White),USM Var 10,Dry Season,13.54,139.0,32.2,3200.3,49.95,12.12,18.4,919080.0,Optimal
+REC-0086,2024,6,Bukidnon,Corn (White),Tiniguib,Wet Season,22.99,208.3,27.8,5020.3,82.49,49.99,18.99,1566485.1,Low Yield
+REC-0087,2023,6,Bukidnon,Corn (White),USM Var 10,Wet Season,4.72,396.0,29.0,1244.4,18.4,14.54,17.29,318136.0,Optimal
+REC-0088,2023,2,Cotabato,Palay (Rice),Mestiso 20,Dry Season,5.41,138.6,28.5,1430.6,24.56,10.38,19.97,490463.2,Optimal
+REC-0089,2022,11,Isabela,Palay (Rice),Mestiso 20,Wet Season,8.48,315.9,27.4,2314.3,41.02,7.05,19.79,811785.8,High Yield
+REC-0090,2024,1,Isabela,Palay (Rice),NSIC Rc 402,Dry Season,13.16,121.6,30.0,3789.1,60.3,12.22,19.14,1154142.0,Optimal
+REC-0091,2024,8,Bukidnon,Corn (Yellow),NK6410 BT/GT,Wet Season,11.72,239.1,28.8,3421.3,61.85,24.91,17.66,1092271.0,High Yield
+REC-0092,2026,1,Negros Occidental,Palay (Rice),NSIC Rc 402,Dry Season,23.83,103.5,29.1,6097.3,106.03,70.25,23.74,2517152.2,Optimal
+REC-0093,2022,2,Bukidnon,Corn (White),USM Var 10,Dry Season,13.0,76.5,33.9,4058.2,51.71,33.0,16.65,860971.5,Optimal
+REC-0094,2024,7,Iloilo,Palay (Rice),Mestiso 20,Wet Season,20.19,358.8,25.7,4920.7,94.85,57.02,21.63,2051605.5,Optimal
+REC-0095,2025,2,Isabela,Corn (Yellow),Dekalb 6919S,Dry Season,22.3,113.6,30.6,5276.8,112.59,69.04,17.42,1961317.8,High Yield
+REC-0096,2023,12,Bukidnon,Corn (Yellow),NK6410 BT/GT,Dry Season,6.97,52.9,33.2,1275.4,33.25,17.3,18.94,629755.0,Optimal
+REC-0097,2025,1,Nueva Ecija,Corn (White),USM Var 10,Dry Season,10.95,107.6,31.8,3310.3,42.32,13.42,19.82,838782.4,Optimal
+REC-0098,2023,4,Cotabato,Palay (Rice),NSIC Rc 160,Dry Season,18.32,120.7,29.7,5632.4,84.82,19.22,18.77,1592071.4,Optimal
+REC-0099,2024,10,Isabela,Palay (Rice),Mestiso 20,Wet Season,20.25,242.2,27.9,6429.9,102.23,86.12,23.92,2445341.6,High Yield
+REC-0100,2026,6,Isabela,Corn (Yellow),Dekalb 6919S,Wet Season,15.78,303.0,26.4,3230.4,77.1,21.63,15.99,1232829.0,High Yield
+REC-0101,2026,6,Bukidnon,Corn (Yellow),Pioneer P3582,Wet Season,24.27,392.1,29.2,7749.1,132.12,84.19,18.41,2432329.2,High Yield
+REC-0102,2026,8,Nueva Ecija,Palay (Rice),Mestiso 20,Wet Season,19.07,188.4,29.1,5729.0,94.24,39.94,21.24,2001657.6,High Yield
+REC-0103,2024,9,Negros Occidental,Palay (Rice),NSIC Rc 222,Wet Season,21.53,188.5,26.8,6683.4,107.56,16.52,20.02,2153351.2,High Yield
+REC-0104,2026,12,Iloilo,Corn (Yellow),Pioneer P3582,Dry Season,4.07,157.3,33.9,767.7,19.81,10.13,18.97,375795.7,High Yield
+REC-0105,2024,1,Iloilo,Corn (White),USM Var 10,Dry Season,22.15,145.7,32.0,6624.7,86.68,55.32,20.27,1757003.6,Optimal
+REC-0106,2025,7,Nueva Ecija,Corn (Yellow),Dekalb 6919S,Wet Season,22.22,410.7,27.4,6734.2,119.49,86.51,15.02,1794739.8,High Yield
+REC-0107,2025,2,Iloilo,Palay (Rice),NSIC Rc 402,Dry Season,21.06,110.9,28.0,4637.1,90.17,29.92,22.29,2009889.3,Optimal
+REC-0108,2024,7,Nueva Ecija,Corn (Yellow),NK6410 BT/GT,Wet Season,14.22,411.1,26.9,3819.0,73.83,16.37,19.19,1416797.7,High Yield
+REC-0109,2024,1,Isabela,Corn (White),Tiniguib,Dry Season,19.62,135.0,30.8,3690.7,69.25,28.98,19.17,1327522.5,Low Yield
+REC-0110,2024,11,Cotabato,Palay (Rice),NSIC Rc 222,Wet Season,17.56,287.0,26.6,5612.1,88.49,41.23,21.06,1863599.4,High Yield
+REC-0111,2026,11,Bukidnon,Palay (Rice),NSIC Rc 402,Wet Season,6.69,199.8,28.2,1817.2,32.22,14.3,24.16,778435.2,High Yield
+REC-0112,2022,5,Nueva Ecija,Corn (Yellow),Pioneer P3582,Dry Season,24.62,99.1,33.4,5224.2,120.32,20.67,15.96,1920307.2,High Yield
+REC-0113,2024,8,Isabela,Corn (Yellow),Pioneer P3582,Wet Season,5.24,228.9,25.9,1055.9,25.98,18.39,15.08,391778.4,High Yield
+REC-0114,2023,3,Isabela,Palay (Rice),Mestiso 20,Dry Season,5.86,105.5,28.0,1545.7,25.33,8.19,22.14,560806.2,Optimal
+REC-0115,2026,5,Isabela,Corn (Yellow),NK6410 BT/GT,Dry Season,15.37,102.0,33.9,3088.5,75.17,62.56,16.78,1261352.6,High Yield
+REC-0116,2022,1,Bukidnon,Corn (Yellow),Dekalb 6919S,Dry Season,23.89,158.9,32.3,6805.8,125.86,27.94,15.66,1970967.6,High Yield
+REC-0117,2025,4,Cotabato,Corn (Yellow),Dekalb 6919S,Dry Season,9.63,143.1,33.6,1831.0,46.49,33.81,15.37,714551.3,High Yield
+REC-0118,2023,10,Iloilo,Palay (Rice),NSIC Rc 402,Wet Season,20.31,228.0,26.2,3953.1,90.68,58.45,22.32,2023977.6,Optimal
+REC-0119,2022,2,Negros Occidental,Palay (Rice),NSIC Rc 160,Dry Season,23.48,163.7,31.8,6801.7,107.54,57.76,22.46,2415348.4,Optimal
+REC-0120,2024,9,Iloilo,Corn (Yellow),Pioneer P3582,Wet Season,5.35,285.3,28.4,1407.4,28.46,13.82,17.93,510287.8,High Yield
+REC-0121,2025,8,Cotabato,Corn (Yellow),Dekalb 6919S,Wet Season,21.99,284.1,25.7,4455.9,106.93,22.14,17.22,1841334.6,High Yield
+REC-0122,2022,7,Bukidnon,Palay (Rice),NSIC Rc 222,Wet Season,12.37,388.4,28.4,3512.8,59.74,23.43,21.05,1257527.0,High Yield
+REC-0123,2023,1,Isabela,Palay (Rice),Mestiso 20,Dry Season,13.58,120.6,28.2,3196.4,59.54,36.23,23.26,1384900.4,Optimal
+REC-0124,2026,12,Cotabato,Corn (White),Tiniguib,Dry Season,10.52,105.9,33.0,2240.9,38.3,16.61,19.99,765617.0,Optimal
+REC-0125,2023,7,Isabela,Corn (Yellow),Pioneer P3582,Wet Season,11.21,196.6,27.2,2170.6,54.47,33.44,17.61,959216.7,High Yield
+REC-0126,2022,9,Nueva Ecija,Palay (Rice),NSIC Rc 222,Wet Season,10.88,385.9,25.5,2854.7,51.47,22.01,22.09,1136972.3,Optimal
+REC-0127,2023,3,Nueva Ecija,Palay (Rice),NSIC Rc 402,Dry Season,11.89,89.7,30.7,3254.5,53.62,43.65,22.03,1181248.6,Optimal
+REC-0128,2025,9,Isabela,Palay (Rice),NSIC Rc 160,Wet Season,15.73,265.6,27.6,4553.1,76.86,35.54,22.73,1747027.8,High Yield
+REC-0129,2024,4,Isabela,Corn (White),Tiniguib,Dry Season,7.84,56.9,31.2,2439.2,31.24,15.78,17.92,559820.8,Optimal
+REC-0130,2026,2,Isabela,Palay (Rice),NSIC Rc 160,Dry Season,24.18,50.6,33.7,6515.9,108.68,50.9,23.71,2576802.8,Optimal
+REC-0131,2025,7,Isabela,Corn (Yellow),Pioneer P3582,Wet Season,2.2,253.9,28.3,458.2,10.84,8.21,17.0,184280.0,High Yield
+REC-0132,2023,11,Negros Occidental,Palay (Rice),NSIC Rc 160,Wet Season,17.56,299.3,28.0,5296.9,87.03,14.91,21.92,1907697.6,High Yield
+REC-0133,2022,1,Isabela,Corn (White),Tiniguib,Dry Season,6.57,129.1,30.4,1781.6,25.09,4.61,21.0,526890.0,Optimal
+REC-0134,2026,9,Negros Occidental,Corn (White),IPB Var 6,Wet Season,3.63,249.3,25.9,984.0,13.54,10.8,19.94,269987.6,Optimal
+REC-0135,2026,9,Iloilo,Palay (Rice),NSIC Rc 160,Wet Season,8.95,388.5,27.0,1983.0,40.62,23.43,22.28,905013.6,Optimal
+REC-0136,2026,9,Isabela,Corn (Yellow),Dekalb 6919S,Wet Season,15.52,311.0,27.3,2825.5,74.12,19.86,17.64,1307476.8,Optimal
+REC-0137,2022,3,Cotabato,Corn (Yellow),Pioneer P3582,Dry Season,14.25,164.2,33.1,4388.9,76.86,37.18,16.11,1238214.6,High Yield
+REC-0138,2023,12,Cotabato,Palay (Rice),NSIC Rc 402,Dry Season,23.95,52.2,29.2,4336.4,97.92,76.24,22.38,2191449.6,Optimal
+REC-0139,2025,5,Nueva Ecija,Palay (Rice),NSIC Rc 402,Dry Season,12.76,73.3,29.0,3399.6,57.91,30.26,24.08,1394472.8,Optimal
+REC-0140,2023,2,Isabela,Corn (Yellow),Pioneer P3582,Dry Season,7.91,99.6,28.7,1624.4,38.61,10.7,18.07,697682.7,High Yield
+REC-0141,2023,10,Negros Occidental,Corn (Yellow),Dekalb 6919S,Wet Season,23.07,281.9,25.8,6787.3,122.93,18.66,15.51,1906644.3,High Yield
+REC-0142,2025,9,Cotabato,Corn (Yellow),NK6410 BT/GT,Wet Season,20.15,335.2,26.2,4644.7,99.89,68.82,19.08,1905901.2,High Yield
+REC-0143,2025,2,Bukidnon,Corn (Yellow),Dekalb 6919S,Dry Season,18.7,152.1,32.0,5485.3,99.23,25.51,16.91,1677979.3,High Yield
+REC-0144,2022,7,Iloilo,Palay (Rice),Mestiso 20,Wet Season,14.08,222.8,26.7,2988.3,64.17,38.28,19.74,1266715.8,Optimal
+REC-0145,2022,9,Bukidnon,Palay (Rice),NSIC Rc 222,Wet Season,24.71,212.7,28.3,5846.5,115.78,97.7,22.65,2622417.0,Optimal
+REC-0146,2023,6,Isabela,Palay (Rice),NSIC Rc 402,Wet Season,15.09,245.8,25.8,2897.2,66.97,19.04,23.87,1598573.9,Optimal
+REC-0147,2022,7,Cotabato,Palay (Rice),NSIC Rc 402,Wet Season,3.13,304.6,25.8,914.1,15.49,9.38,23.78,368352.2,High Yield
+REC-0148,2024,6,Iloilo,Corn (Yellow),NK6410 BT/GT,Wet Season,17.23,418.6,28.1,4446.9,87.97,41.84,18.29,1608971.3,High Yield
+REC-0149,2025,5,Iloilo,Palay (Rice),Mestiso 20,Dry Season,5.62,132.8,29.2,1433.2,24.87,9.78,23.04,573004.8,Optimal
+REC-0150,2026,7,Cotabato,Corn (Yellow),Dekalb 6919S,Wet Season,10.88,216.6,29.5,3370.4,58.44,43.21,17.43,1018609.2,High Yield
+REC-0151,2023,8,Cotabato,Corn (Yellow),Pioneer P3582,Wet Season,19.25,210.7,28.8,5572.6,101.6,21.47,16.62,1688592.0,High Yield
+REC-0152,2024,3,Negros Occidental,Corn (White),IPB Var 6,Dry Season,10.83,103.7,31.6,2731.3,40.11,19.97,20.64,827870.4,Optimal
+REC-0153,2023,12,Isabela,Corn (White),IPB Var 6,Dry Season,23.37,64.0,32.9,5451.9,85.77,17.72,17.87,1532709.9,Optimal
+REC-0154,2023,3,Nueva Ecija,Palay (Rice),NSIC Rc 160,Dry Season,9.63,167.1,31.8,2842.3,44.6,33.6,19.3,860780.0,Optimal
+REC-0155,2026,4,Negros Occidental,Corn (White),Tiniguib,Dry Season,13.31,97.8,28.9,3080.7,48.83,17.98,18.45,900913.5,Optimal
+REC-0156,2025,6,Bukidnon,Corn (Yellow),Pioneer P3582,Wet Season,1.51,184.2,27.9,348.9,7.57,4.13,16.74,126721.8,High Yield
+REC-0157,2024,2,Iloilo,Palay (Rice),NSIC Rc 222,Dry Season,2.86,133.4,33.9,610.6,11.94,2.31,22.65,270441.0,Optimal
+REC-0158,2026,7,Negros Occidental,Corn (Yellow),Dekalb 6919S,Wet Season,6.69,221.7,28.1,1998.5,35.65,25.11,18.26,650969.0,High Yield
+REC-0159,2024,7,Bukidnon,Palay (Rice),Mestiso 20,Wet Season,13.85,295.6,26.2,3243.5,64.33,35.86,23.24,1495029.2,Optimal
+REC-0160,2022,5,Bukidnon,Corn (Yellow),Dekalb 6919S,Dry Season,21.11,125.5,29.2,3990.8,100.65,41.27,15.19,1528873.5,Optimal
+REC-0161,2025,7,Bukidnon,Palay (Rice),NSIC Rc 402,Wet Season,5.01,210.5,29.0,1072.6,23.2,17.44,22.18,514576.0,Optimal
+REC-0162,2022,9,Bukidnon,Palay (Rice),NSIC Rc 160,Wet Season,3.9,338.1,29.3,1143.7,19.41,6.71,18.96,368013.6,High Yield
+REC-0163,2024,7,Isabela,Corn (White),IPB Var 6,Wet Season,16.99,394.8,28.0,4518.5,64.29,42.83,17.18,1104502.2,Optimal
+REC-0164,2022,7,Bukidnon,Corn (Yellow),NK6410 BT/GT,Wet Season,18.33,197.3,25.8,3330.5,86.77,57.81,19.3,1674661.0,Optimal
+REC-0165,2024,4,Isabela,Palay (Rice),NSIC Rc 160,Dry Season,19.7,129.4,29.1,4026.2,83.01,27.85,23.09,1916700.9,Optimal
+REC-0166,2022,8,Isabela,Palay (Rice),Mestiso 20,Wet Season,19.58,329.9,27.0,4088.2,88.46,51.35,19.23,1701085.8,Optimal
+REC-0167,2023,7,Negros Occidental,Corn (Yellow),NK6410 BT/GT,Wet Season,2.49,412.4,28.7,550.3,12.34,8.31,17.62,217430.8,High Yield
+REC-0168,2023,1,Nueva Ecija,Corn (White),Tiniguib,Dry Season,23.31,77.0,30.2,5605.8,86.07,49.84,18.48,1590573.6,Optimal
+REC-0169,2026,12,Isabela,Corn (White),Tiniguib,Dry Season,6.14,156.4,31.9,1351.0,22.29,17.68,20.31,452709.9,Optimal
+REC-0170,2026,8,Cotabato,Palay (Rice),NSIC Rc 222,Wet Season,19.08,313.9,26.2,3578.3,84.62,57.31,20.42,1727940.4,Optimal
+REC-0171,2026,2,Bukidnon,Palay (Rice),Mestiso 20,Dry Season,4.04,132.2,28.6,1273.1,18.56,8.16,20.55,381408.0,Optimal
+REC-0172,2024,7,Nueva Ecija,Corn (Yellow),NK6410 BT/GT,Wet Season,17.69,389.6,28.0,5069.2,93.43,44.2,15.72,1468719.6,High Yield
+REC-0173,2026,3,Isabela,Palay (Rice),NSIC Rc 222,Dry Season,24.81,61.9,30.4,7244.8,114.1,66.31,22.9,2612890.0,Optimal
+REC-0174,2022,4,Bukidnon,Palay (Rice),NSIC Rc 222,Dry Season,13.82,151.8,33.0,4098.7,63.29,42.7,18.57,1175295.3,Optimal
+REC-0175,2024,5,Nueva Ecija,Corn (Yellow),Dekalb 6919S,Dry Season,4.43,96.2,31.9,1281.4,23.3,3.53,17.98,418934.0,High Yield
+REC-0176,2025,12,Cotabato,Palay (Rice),NSIC Rc 160,Dry Season,20.16,61.2,31.5,4986.3,88.54,17.3,22.35,1978869.0,Optimal
+REC-0177,2025,8,Isabela,Corn (Yellow),Dekalb 6919S,Wet Season,15.68,342.4,28.7,3414.7,77.33,14.77,15.35,1187015.5,High Yield
+REC-0178,2026,4,Iloilo,Palay (Rice),NSIC Rc 160,Dry Season,13.66,102.8,28.9,3086.4,59.25,12.56,21.1,1250175.0,Optimal
+REC-0179,2024,11,Isabela,Palay (Rice),NSIC Rc 402,Wet Season,18.74,251.9,26.2,5045.9,89.79,75.76,22.62,2031049.8,Optimal
+REC-0180,2023,5,Negros Occidental,Corn (Yellow),Dekalb 6919S,Dry Season,5.84,93.5,30.0,1072.6,27.78,20.34,15.11,419755.8,Optimal
+REC-0181,2026,3,Nueva Ecija,Palay (Rice),NSIC Rc 222,Dry Season,23.61,81.1,30.6,7134.5,109.42,51.51,23.32,2551674.4,Optimal
+REC-0182,2025,7,Iloilo,Palay (Rice),NSIC Rc 160,Wet Season,22.74,398.3,28.6,4115.6,100.17,30.82,18.84,1887202.8,Optimal
+REC-0183,2022,4,Isabela,Palay (Rice),NSIC Rc 222,Dry Season,1.81,83.9,28.3,335.0,7.13,5.93,23.22,165558.6,Optimal
+REC-0184,2022,6,Iloilo,Palay (Rice),NSIC Rc 402,Wet Season,3.04,297.0,25.6,573.9,13.15,3.25,23.94,314811.0,Optimal
+REC-0185,2023,8,Nueva Ecija,Corn (Yellow),NK6410 BT/GT,Wet Season,14.39,210.7,29.0,3382.8,72.41,35.93,17.81,1289622.1,High Yield
+REC-0186,2023,5,Nueva Ecija,Corn (White),IPB Var 6,Dry Season,14.79,105.7,33.8,3922.2,56.11,12.9,18.07,1013907.7,Optimal
+REC-0187,2022,7,Iloilo,Palay (Rice),Mestiso 20,Wet Season,17.57,310.8,29.4,3722.0,80.2,42.84,23.25,1864650.0,Optimal
+REC-0188,2023,1,Cotabato,Corn (Yellow),Pioneer P3582,Dry Season,11.57,66.9,32.0,2432.6,55.82,42.05,15.44,861860.8,High Yield
+REC-0189,2025,8,Cotabato,Palay (Rice),NSIC Rc 402,Wet Season,19.99,206.9,26.9,6335.4,100.77,76.64,20.54,2069815.8,High Yield
+REC-0190,2026,6,Isabela,Corn (Yellow),Pioneer P3582,Wet Season,5.3,241.3,29.3,1369.7,27.75,15.0,18.38,510045.0,High Yield
+REC-0191,2025,1,Nueva Ecija,Corn (Yellow),Pioneer P3582,Dry Season,10.68,145.8,30.2,2597.8,53.77,15.43,16.98,913014.6,High Yield
+REC-0192,2025,9,Isabela,Palay (Rice),Mestiso 20,Wet Season,15.07,332.3,28.7,3548.0,70.1,36.67,23.99,1681699.0,Optimal
+REC-0193,2025,2,Cotabato,Palay (Rice),Mestiso 20,Dry Season,8.94,152.9,33.4,1955.8,38.0,23.1,23.86,906680.0,Optimal
+REC-0194,2024,9,Cotabato,Palay (Rice),Mestiso 20,Wet Season,20.38,301.2,29.4,4860.4,95.01,58.67,24.4,2318244.0,Optimal
+REC-0195,2024,7,Iloilo,Corn (Yellow),Pioneer P3582,Wet Season,4.55,344.8,25.9,837.7,21.48,17.86,16.71,358930.8,Optimal
+REC-0196,2023,6,Isabela,Palay (Rice),NSIC Rc 222,Wet Season,18.19,255.4,27.4,5366.6,90.01,36.05,21.26,1913612.6,High Yield
+REC-0197,2025,10,Isabela,Palay (Rice),NSIC Rc 402,Wet Season,7.24,207.1,25.8,2032.1,35.56,10.09,22.94,815746.4,High Yield
+REC-0198,2022,5,Cotabato,Corn (Yellow),Dekalb 6919S,Dry Season,20.45,151.2,29.5,3770.1,97.31,21.84,18.33,1783692.3,Optimal
+REC-0199,2022,4,Isabela,Palay (Rice),Mestiso 20,Dry Season,6.84,150.4,29.7,1846.8,30.81,9.21,20.33,626367.3,Optimal
+REC-0200,2025,4,Bukidnon,Palay (Rice),NSIC Rc 222,Dry Season,21.97,141.9,32.7,6000.0,99.8,78.35,20.06,2001988.0,Optimal
+REC-0201,2024,2,Nueva Ecija,Corn (Yellow),Dekalb 6919S,Dry Season,12.01,105.2,33.2,3080.9,61.69,27.5,15.5,956195.0,High Yield
+REC-0202,2023,6,Cotabato,Palay (Rice),Mestiso 20,Wet Season,8.08,386.0,26.7,2484.7,40.35,28.79,23.02,928857.0,High Yield
+REC-0203,2022,11,Cotabato,Palay (Rice),NSIC Rc 402,Wet Season,16.26,307.8,28.0,3950.8,76.16,25.46,18.91,1440185.6,Optimal
+REC-0204,2022,11,Isabela,Palay (Rice),NSIC Rc 222,Wet Season,3.24,234.3,28.4,854.8,15.42,11.78,18.89,291283.8,Optimal
+REC-0205,2022,8,Cotabato,Corn (White),IPB Var 6,Wet Season,5.86,199.0,26.5,1706.7,22.75,17.04,20.98,477295.0,Optimal
+REC-0206,2026,3,Isabela,Corn (Yellow),NK6410 BT/GT,Dry Season,12.98,138.5,31.2,2395.7,61.65,12.04,18.91,1165801.5,Optimal
+REC-0207,2025,9,Isabela,Corn (White),IPB Var 6,Wet Season,9.51,219.6,26.2,2974.1,38.14,23.78,19.38,739153.2,Optimal
+REC-0208,2025,3,Cotabato,Palay (Rice),Mestiso 20,Dry Season,16.83,164.1,31.6,4781.5,76.66,45.53,21.54,1651256.4,Optimal
+REC-0209,2022,12,Iloilo,Palay (Rice),NSIC Rc 222,Dry Season,15.7,158.9,29.4,3858.3,68.45,32.78,22.24,1522328.0,Optimal
+REC-0210,2026,6,Negros Occidental,Palay (Rice),Mestiso 20,Wet Season,21.57,191.9,28.8,6431.1,105.92,50.21,20.21,2140643.2,High Yield
+REC-0211,2023,11,Cotabato,Palay (Rice),Mestiso 20,Wet Season,2.54,246.7,28.8,558.4,11.69,6.46,23.78,277988.2,Optimal
+REC-0212,2024,11,Nueva Ecija,Palay (Rice),Mestiso 20,Wet Season,4.59,245.9,27.1,1097.3,21.92,17.21,20.97,459662.4,Optimal
+REC-0213,2026,10,Negros Occidental,Corn (Yellow),NK6410 BT/GT,Wet Season,23.94,377.1,25.5,6442.2,124.38,28.62,18.09,2250034.2,High Yield
+REC-0214,2023,5,Isabela,Palay (Rice),NSIC Rc 402,Dry Season,4.34,100.3,32.5,824.3,17.77,7.08,18.98,337274.6,Optimal
+REC-0215,2022,10,Bukidnon,Corn (White),USM Var 10,Wet Season,10.01,322.5,25.5,2693.2,38.06,25.0,20.43,777565.8,Optimal
+REC-0216,2024,8,Bukidnon,Palay (Rice),NSIC Rc 160,Wet Season,20.77,346.8,27.6,5043.8,97.7,41.97,19.01,1857277.0,Optimal
+REC-0217,2022,7,Negros Occidental,Corn (White),Tiniguib,Wet Season,20.69,196.2,27.0,6191.6,80.59,60.7,18.94,1526374.6,Optimal
+REC-0218,2024,12,Nueva Ecija,Corn (Yellow),Pioneer P3582,Dry Season,15.11,141.1,28.6,4601.8,81.14,33.19,15.06,1221968.4,High Yield
+REC-0219,2023,8,Negros Occidental,Palay (Rice),Mestiso 20,Wet Season,5.39,335.0,25.7,1545.1,26.35,10.94,21.6,569160.0,High Yield
+REC-0220,2024,1,Nueva Ecija,Palay (Rice),NSIC Rc 402,Dry Season,3.88,151.7,31.2,1155.6,18.08,9.8,21.98,397398.4,Optimal
+REC-0221,2023,5,Bukidnon,Palay (Rice),NSIC Rc 222,Dry Season,6.87,167.3,31.2,1367.2,28.71,12.63,24.05,690475.5,Optimal
+REC-0222,2026,5,Nueva Ecija,Palay (Rice),NSIC Rc 160,Dry Season,8.3,158.0,28.7,2604.8,38.88,30.01,20.38,792374.4,Optimal
+REC-0223,2026,11,Negros Occidental,Corn (Yellow),NK6410 BT/GT,Wet Season,24.09,273.5,27.0,5484.2,119.6,63.29,17.49,2091804.0,High Yield
+REC-0224,2024,10,Nueva Ecija,Corn (Yellow),Dekalb 6919S,Wet Season,20.93,350.2,26.2,5254.3,106.82,33.6,18.05,1928101.0,High Yield
+REC-0225,2025,8,Negros Occidental,Corn (White),USM Var 10,Wet Season,24.99,216.1,28.8,5223.5,89.5,33.84,17.85,1597575.0,Low Yield
+REC-0226,2026,8,Bukidnon,Corn (Yellow),Dekalb 6919S,Wet Season,2.43,294.1,27.7,514.9,12.21,9.6,19.34,236141.4,High Yield
+REC-0227,2026,6,Isabela,Corn (Yellow),NK6410 BT/GT,Wet Season,20.08,210.0,28.7,4389.6,99.07,48.38,19.41,1922948.7,High Yield
+REC-0228,2025,6,Iloilo,Corn (White),USM Var 10,Wet Season,13.78,315.1,27.3,3649.0,51.67,20.85,20.63,1065952.1,Optimal
+REC-0229,2024,2,Cotabato,Corn (Yellow),NK6410 BT/GT,Dry Season,11.92,122.3,31.5,3491.6,63.41,9.65,15.27,968270.7,High Yield
+REC-0230,2024,11,Nueva Ecija,Corn (Yellow),NK6410 BT/GT,Wet Season,2.22,413.2,26.4,627.7,11.68,9.35,18.43,215262.4,High Yield
+REC-0231,2023,10,Cotabato,Palay (Rice),NSIC Rc 402,Wet Season,16.36,334.7,28.8,3708.4,75.57,63.73,23.26,1757758.2,Optimal
+REC-0232,2024,1,Negros Occidental,Palay (Rice),NSIC Rc 160,Dry Season,9.53,125.9,28.4,1723.0,39.72,28.81,24.12,958046.4,Optimal
+REC-0233,2024,2,Isabela,Corn (White),IPB Var 6,Dry Season,3.95,97.9,32.3,866.0,14.42,7.99,19.34,278882.8,Optimal
+REC-0234,2024,11,Bukidnon,Corn (Yellow),NK6410 BT/GT,Wet Season,21.92,343.6,26.0,6529.8,116.4,56.43,16.09,1872876.0,High Yield
+REC-0235,2025,2,Bukidnon,Palay (Rice),NSIC Rc 160,Dry Season,8.1,146.4,33.6,1917.4,35.15,10.83,21.36,750804.0,Optimal
+REC-0236,2026,3,Bukidnon,Corn (Yellow),NK6410 BT/GT,Dry Season,9.91,127.7,28.7,3016.7,53.47,24.84,17.26,922892.2,High Yield
+REC-0237,2025,2,Isabela,Corn (Yellow),Pioneer P3582,Dry Season,7.19,135.7,32.9,2103.5,38.57,26.72,15.64,603234.8,High Yield
+REC-0238,2023,2,Cotabato,Palay (Rice),NSIC Rc 402,Dry Season,20.86,136.6,29.6,4930.1,91.7,25.89,19.12,1753304.0,Optimal
+REC-0239,2022,7,Cotabato,Corn (Yellow),Pioneer P3582,Wet Season,15.21,292.1,26.9,4740.4,82.23,62.21,17.54,1442314.2,High Yield
+REC-0240,2026,3,Nueva Ecija,Corn (Yellow),Pioneer P3582,Dry Season,22.88,95.3,33.8,4404.4,109.94,54.49,18.09,1988814.6,High Yield
